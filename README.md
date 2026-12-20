@@ -71,6 +71,7 @@ python3 scripts/check_site.py
 | Utsushi.Win | [README](https://github.com/SilentMalachite/Utsushi.Win#readme)、[v0.2.0](https://github.com/SilentMalachite/Utsushi.Win/releases/tag/v0.2.0)。2026-09-14に非プレリリースと `Utsushi-0.2.0-win-x64.zip` の添付を確認。GUI/CLIの変換工程と制限を照合。2026-10-17にREADMEで、GUIはパスワード付きPDFを変換できず、CLIの `--password` で扱えることを再確認 |
 | Hitoiki（一息） | [日本語README](https://github.com/SilentMalachite/hitoiki/blob/main/README.ja.md)、[英語README](https://github.com/SilentMalachite/hitoiki#readme)、[v0.2.0](https://github.com/SilentMalachite/hitoiki/releases/tag/v0.2.0)。2026-09-29に公開・非fork、非プレリリースと `hitoiki-0.2.0-arm64.dmg`、`hitoiki-0.2.0-arm64-mac.zip`、`hitoiki.Setup.0.2.0.exe` を確認。休憩表示、予定の重複統合、緊急解除、端末内の設定と通信なし、初回起動・入力ロック・設定方法の制限を照合。2026-10-17に英語READMEで、Esc 3秒長押しの緊急解除と、トレイから開く設定画面・JSONファイルでの設定を再確認 |
 | Tsumugi | [README](https://github.com/SilentMalachite/Tsumugi#readme)。[v1.0.0](https://github.com/SilentMalachite/Tsumugi/releases/tag/v1.0.0)。2026-10-27に公開・非fork、非プレリリースと `Tsumugi-1.0.0-osx-arm64.zip`、`Tsumugi-1.0.0-win-x64.zip`、`SHA256SUMS.txt` を確認。フェーズ2（記録＋工賃計算、PDF帳票）を完成形とし、同梱の国保連請求データ生成を未検証の実験的機能とする記述と、Windows版の実機smoke未実施を照合 |
+| Mosa Prolog | [日本語README](https://github.com/SilentMalachite/mosa-prolog/blob/main/README.ja.md)、[英語README](https://github.com/SilentMalachite/mosa-prolog#readme)、[マニュアル第4章「事実と規則」](https://github.com/SilentMalachite/mosa-prolog/blob/main/docs/manual/ja/04-facts-rules.md)、[v0.5.8](https://github.com/SilentMalachite/mosa-prolog/releases/tag/v0.5.8)。2026-12-20に公開・非fork、正式リリースのmacOS（arm64）・Linux（x86_64）・Windows（x64）向け配布物を確認。親子関係の例、対話実行と単独の実行ファイルへの変換を照合 |
 | Ayumi | [README](https://github.com/SilentMalachite/Ayumi#readme)。個別支援計画・支援記録、PC1台とLANの構成、請求機能は対象外と確認 |
 | BudgetTracker | [README](https://github.com/SilentMalachite/BudgetTracker#readme) |
 | MonoOto | [README](https://github.com/SilentMalachite/MonoOto#readme)。ファイル再生対応の試作。実機継続再生・聴取評価の未検証を反映 |
@@ -80,6 +81,12 @@ python3 scripts/check_site.py
 現状は公開情報で分かる制作物と設計を説明しています。2026-09-11の本人指定に基づき、日英のAboutに略歴（考古学 → 高校講師 → 身体障がい者施設主任支援員 → 病院検査業務 → 就労継続支援B型職業指導員）と保有資格「産業カウンセラー」を掲載しています。2026-10-17の本人指定により、QA経験「MozillaのWebテストプロジェクトにコミュニティとして参加」と、福祉・医療・教育・文化財の現場経験を生かせるという強みを追加しました。参加時期・役割は未提供です。各作品の詳細な担当分担、在職期間、希望職種は未提供であり、架空の情報は入れていません。具体的な経験・役割を追記する場合は、本人の確認とWeb公開の意向を反映してください。
 
 Contactには、本人が公開用として指定したX・Facebookのリンクとメールアドレスを掲載しています。2026-10-17の本人指示により、メールアドレスは `[at]` 表記をやめ、そのまま表示しています。
+
+## Mosa Prologを補足事例に追加（2026-12-20）
+
+日英の More Work & Writing に5件目として追加した。見出しからソースへ、本文下のリンクから配布ページへ移動できる。既存の6分野には当てはめず、どの分野を選んでも表示する。
+
+`python3 scripts/check_site.py` と `git diff --check` が成功。ローカルHTTPの `/Portfolio/` 配下で、Chromiumの日英表示（320・768・1440px幅、320px幅で文字200%）、言語切替、分野選択、追加リンクのキーボード操作、JavaScript無効時の表示、A4印刷PDFの追加箇所を確認した。Safariはリモートオートメーションが無効のため未検証。実機スマートフォン、VoiceOver、公開環境、Mosa Prolog本体の動作は未確認。
 
 ## Tsumugiを補足事例へ移動（2026-10-27）
 
